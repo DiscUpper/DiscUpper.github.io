@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>「真・起きレール（起きれるアラーム電車向け）」プライバシーポリシー</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fafafa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #2e7d32;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --card: #1e1e1e;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #66bb6a;
+        --border: #333333;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 24px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.6rem;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 10px;
+    }
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+    h3 {
+      margin-top: 1.25rem;
+      font-size: 1.02rem;
+    }
+    p, li {
+      font-size: 0.96rem;
+    }
+    ul {
+      padding-left: 1.4rem;
+    }
+    a {
+      color: var(--accent);
+    }
+    .meta {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>「真・起きレール（起きれるアラーム電車向け）」プライバシーポリシー</h1>
+    <p>
+      <strong>真・起きレール（起きれるアラーム電車向け）</strong>（パッケージ名：<code>com.skyworks.mk02.okirail2</code>、以下「本アプリ」といいます）は、
+      利用者のプライバシーを尊重し、個人情報および利用者情報の適切な取り扱いに努めます。
+      本プライバシーポリシーでは、本アプリにおける情報の取り扱いについて定めます。
+    </p>
+
+    <h2>1. 取得する情報および利用目的</h2>
+
+    <h3>(1) 位置情報</h3>
+    <p>本アプリは、以下の目的のために端末の位置情報（正確な位置情報およびおおよその位置情報）を利用します。</p>
+    <ul>
+      <li>Google マップ上での現在地表示および目的地の設定</li>
+      <li>利用者が監視スイッチを ON にしている間（フォアグラウンドサービス稼働中）、現在地と登録された目的地との距離を算出し、接近時に通知・アラーム・バイブレーションで知らせるため</li>
+    </ul>
+    <p>
+      本アプリが取得した位置情報は<strong>端末内での距離判定のみに使用</strong>され、開発者が管理するサーバーへ送信・保存することはありません。
+      また、監視スイッチが OFF の間はバックグラウンドでの位置情報取得を行いません。
+    </p>
+
+    <h3>(2) アプリ内の設定・登録データ</h3>
+    <p>
+      本アプリで登録した目的地（名称・座標・ON/OFF 状態）、通知距離、アラーム音設定などは、利用者の端末内（SharedPreferences）にのみ保存されます。
+      これらの情報は開発者のサーバーへ送信されず、本アプリをアンインストールすることで端末から削除されます。
+    </p>
+
+    <h2>2. 第三者サービスの利用について</h2>
+    <p>
+      本アプリでは、機能提供および広告配信のため、以下の第三者サービス・API を利用しています。
+      各サービスにおける情報の取り扱いについては、それぞれのプライバシーポリシーおよび利用規約をご確認ください。
+    </p>
+
+    <h3>(1) Google Maps SDK for Android（地図表示）</h3>
+    <p>
+      目的地の設定画面で地図を表示するために Google LLC が提供する Google Maps SDK for Android を利用しています。
+      地図表示に伴い、位置情報や端末情報等が Google LLC に送信される場合があります。
+    </p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a></li>
+    </ul>
+
+    <h3>(2) Google AdMob（広告配信）</h3>
+    <p>
+      本アプリでは、広告配信のために Google LLC が提供する Google AdMob を利用しています。
+      広告の配信・最適化および不正防止のため、広告 ID、おおよその位置情報（IP アドレス等）、アプリの操作情報、クラッシュログ・診断データ等が Google LLC により自動的に収集・共有される場合があります。
+    </p>
+    <ul>
+      <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a></li>
+      <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 広告に関するポリシー</a></li>
+    </ul>
+    <p>
+      利用者は端末の設定（Android の「設定」→「Google」→「広告」）から、広告のパーソナライズ設定の変更や広告 ID のリセット・削除を行うことができます。
+    </p>
+
+    <h3>(3) HeartRails Express（駅・路線データ取得）</h3>
+    <p>
+      「路線から設定」機能において都道府県・路線名・駅名および駅の座標を取得するため、株式会社ハートレイルズが提供する HeartRails Express API を利用しています。
+      本 API へは検索対象の都道府県名・路線名・駅名のみを送信し、利用者の現在地や個人を特定する情報は送信しません。
+    </p>
+    <ul>
+      <li><a href="https://express.heartrails.com/" target="_blank" rel="noopener noreferrer">HeartRails Express</a></li>
+    </ul>
+
+    <h2>3. 第三者提供について</h2>
+    <p>
+      開発者は、法令に基づく場合を除き、利用者の個人情報を第三者へ提供することはありません
+      （上記「2. 第三者サービスの利用について」に記載した各 SDK による自動収集を除きます）。
+    </p>
+
+    <h2>4. プライバシーポリシーの変更</h2>
+    <p>
+      本プライバシーポリシーの内容は、法令の改正や本アプリの機能変更等に応じて、予告なく改定することがあります。
+      改定後のプライバシーポリシーは、本ページに掲載した時点から効力を生じるものとします。
+    </p>
+
+    <h2>5. お問い合わせ</h2>
+    <p>本プライバシーポリシーおよび本アプリに関するお問い合わせは、以下の窓口までご連絡ください。</p>
+    <ul>
+      <li><strong>アプリ名</strong>：真・起きレール（起きれるアラーム電車向け）</li>
+      <li><strong>運営者</strong>：DiscUpper</li>
+      <li><strong>メールアドレス</strong>：<a href="mailto:disc.upper2015@gmail.com">disc.upper2015@gmail.com</a></li>
+    </ul>
+
+    <p class="meta">制定日：2026年12月</p>
+  </main>
+</body>
+</html>
